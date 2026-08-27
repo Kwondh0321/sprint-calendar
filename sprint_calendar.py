@@ -1,4 +1,4 @@
-"""Generate numbered sprint date ranges from a start date."""
+"""시작일을 기준으로 번호가 붙은 스프린트 날짜 범위를 생성. / Generate numbered sprint date ranges from a start date."""
 
 import argparse
 import datetime as dt
