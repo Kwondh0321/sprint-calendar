@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "sprint-calendar"
 version = "0.1.0"
-description = "Generate numbered sprint date ranges from a start date"
+description = "시작일을 기준으로 번호가 붙은 스프린트 날짜 범위를 생성"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
@@ -25,3 +25,7 @@ sprint-calendar = "sprint_calendar:main"
 
 [tool.setuptools]
 py-modules = ["sprint_calendar"]
+
+[project.urls]
+Source = "https://github.com/Kwondh0321/sprint-calendar"
+Issues = "https://github.com/Kwondh0321/sprint-calendar/issues"
