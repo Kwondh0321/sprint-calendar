@@ -1,0 +1,2 @@
+[console_scripts]
+sprint-calendar = sprint_calendar:main

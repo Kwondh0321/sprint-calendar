@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sprint-calendar"
+version = "0.1.0"
+description = "Generate numbered sprint date ranges from a start date"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Kwondh0321"}]
+keywords = ["cli", "python", "planning"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+
+[project.scripts]
+sprint-calendar = "sprint_calendar:main"
+
+[tool.setuptools]
+py-modules = ["sprint_calendar"]
